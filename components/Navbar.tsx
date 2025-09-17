@@ -52,7 +52,7 @@ export default function Navbar() {
       </div>
 
       {isOpen && (
-        <div className="md:hidden bg-gray-800 bg-opacity-95 backdrop-blur-md px-6 pb-4 space-y-4 text-white font-medium">
+        <div className="md:hidden bg-black/40 backdrop-blur-md px-6 pb-4 space-y-4 text-white font-medium">
           <a href="#home" className="block hover:text-cyan-400 transition">
             Home
           </a>
