@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from "react";
+import Link from "next/link";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -16,27 +17,27 @@ export default function Navbar() {
           </div>
 
           <div className="hidden md:flex space-x-8 text-white font-medium">
-            <a href="/" className="hover:text-cyan-400 transition">
+            <Link href="/" className="hover:text-cyan-400 transition">
               Home
-            </a>
-            <a href="#about" className="hover:text-cyan-400 transition">
+            </Link>
+            <Link href="/about" className="hover:text-cyan-400 transition">
               About
-            </a>
-            <a href="#projects" className="hover:text-cyan-400 transition">
+            </Link>
+            <Link href="/projects" className="hover:text-cyan-400 transition">
               Projects
-            </a>
-            <a href="#contact" className="hover:text-cyan-400 transition">
+            </Link>
+            <a href="/contact" className="hover:text-cyan-400 transition">
               Contact
             </a>
           </div>
 
           <div className="hidden md:block">
-            <a
+            <Link
               href="/resume"
               className="px-4 py-2 rounded-xl bg-gradient-to-r from-cyan-400 to-purple-400 text-black font-semibold shadow hover:scale-105 transition"
             >
               Resume
-            </a>
+            </Link>
           </div>
 
           <div className="md:hidden">
@@ -53,24 +54,24 @@ export default function Navbar() {
 
       {isOpen && (
         <div className="md:hidden bg-black/40 backdrop-blur-md px-6 pb-4 space-y-4 text-white font-medium">
-          <a href="#home" className="block hover:text-cyan-400 transition">
+          <Link href="/" className="block hover:text-cyan-400 transition">
             Home
-          </a>
-          <a href="#about" className="block hover:text-cyan-400 transition">
+          </Link>
+          <Link href="/about" className="block hover:text-cyan-400 transition">
             About
-          </a>
-          <a href="#projects" className="block hover:text-cyan-400 transition">
+          </Link>
+          <Link href="/projects" className="block hover:text-cyan-400 transition">
             Projects
-          </a>
-          <a href="#contact" className="block hover:text-cyan-400 transition">
+          </Link>
+          <Link href="/contact" className="block hover:text-cyan-400 transition">
             Contact
-          </a>
-          <a
+          </Link>
+          <Link
             href="/resume"
             className="block text-center px-4 py-2 rounded-xl bg-gradient-to-r from-cyan-400 to-purple-400 text-black font-semibold shadow hover:scale-105 transition"
           >
             Resume
-          </a>
+          </Link>
         </div>
       )}
     </nav>

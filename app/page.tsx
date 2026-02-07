@@ -8,22 +8,19 @@ import Projects from "@/components/Projects";
 const Home: React.FC = () => {
   return (
     <div className="relative min-h-screen flex  flex-col items-center justify-center overflow-hidden">
-      <section id="home" className="min-h-screen flex items-center">
+      <section className="min-h-screen flex items-center">
         <Hero />
       </section>
 
-      <section id="about" className="min-h-screen flex items-center">
-        <About />
+      <section className="flex items-center">
+        <About variant="brief"/>
       </section>
 
-      <section
-        id="projects"
-        className="min-h-screen flex items-center"
-      >
+      <section className="flex items-center">
         <Projects />
       </section>
 
-      <section id="contact"  className="min-h-screen flex items-center">
+      <section className="flex items-center">
         <Contact />
       </section>
     </div>

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const Hero = () => {
   return (
@@ -29,18 +30,18 @@ const Hero = () => {
             Node.js, and Docker.
           </p>
           <div className="mt-8 flex gap-4 justify-center md:justify-start">
-            <a
+            <Link
               href="#projects"
               className="px-6 py-3 bg-gradient-to-r from-cyan-500 to-purple-600 text-white rounded-xl shadow-lg hover:opacity-90 transition"
             >
               View My Work
-            </a>
-            <a
+            </Link>
+            <Link
               href="#contact"
               className="px-6 py-3 border border-cyan-400 rounded-xl hover:bg-cyan-400 hover:text-black transition"
             >
               Contact Me
-            </a>
+            </Link>
           </div>
         </div>
       </div>
